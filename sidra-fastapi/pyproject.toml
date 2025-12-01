@@ -1,0 +1,28 @@
+[project]
+name = "sidra-fastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mohammed Mujahed Khan", email = "mohammed.khanejd@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.116.1",
+    "pydantic==2.11.7",
+    "sidra-logging",
+]
+
+[project.optional-dependencies]
+postgres = [
+    "sidra-postgres"
+]
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+sidra-postgres = { path = "../sidra-postgres", editable = true }
+sidra-logging = { path = "../sidra-logging", editable = true }
+

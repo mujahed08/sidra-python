@@ -1,0 +1,15 @@
+[project]
+name = "sidra-refimpl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "sidra-fastapi[postgres]>=0.1.0",
+    "sidra-logging",
+    "uvicorn[standard]>=0.35.0",
+]
+
+[tool.uv.sources]
+sidra-logging = { path = "../sidra-logging", editable = true }
+sidra-fastapi = { path = "../sidra-fastapi", editable = true }
